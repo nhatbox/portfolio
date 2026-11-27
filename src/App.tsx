@@ -505,7 +505,7 @@ const works = [
     category: "個人開発 / ブロックチェーン（AI活用）",
     description:
       "AIエージェント（Claude Code）と開発した TypeScript 製ツール。Solana のテスト用ネットワークで独自トークンの発行・送付・権限放棄を行い、追加発行や流動性の引き上げなど暗号資産トークン特有の詐欺リスクを自動で検査する。",
-    url: "https://github.com/katsunoshinutsumi/sol-token-lab",
+    url: "https://github.com/nhatbox/sol-token-lab",
     linkLabel: "GitHub を見る →",
     color: "#14102a",
     img: "/images/works/sol-token-lab.svg",
