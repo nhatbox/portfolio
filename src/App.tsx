@@ -501,6 +501,16 @@ const works = [
     img: "/images/works/nhatbox.jpg",
   },
   {
+    title: "sol-token-lab",
+    category: "個人開発 / ブロックチェーン（AI活用）",
+    description:
+      "AIエージェント（Claude Code）と開発した TypeScript 製ツール。Solana のテスト用ネットワークで独自トークンの発行・送付・権限放棄を行い、追加発行や流動性の引き上げなど暗号資産トークン特有の詐欺リスクを自動で検査する。",
+    url: "https://github.com/katsunoshinutsumi/sol-token-lab",
+    linkLabel: "GitHub を見る →",
+    color: "#14102a",
+    img: "/images/works/sol-token-lab.svg",
+  },
+  {
     title: "ホテリエ",
     category: "HP制作/運営実績",
     url: "https://hotel.inc/hoteliervison/",
@@ -792,7 +802,7 @@ function WorkCard({ work, index }: { work: (typeof works)[0]; index: number }) {
               transition={{ duration: 0.35 }}
               onClick={(e) => e.stopPropagation()}
             >
-              サイトを見る →
+              {work.linkLabel ?? "サイトを見る →"}
             </motion.a>
           </motion.div>
         </div>
